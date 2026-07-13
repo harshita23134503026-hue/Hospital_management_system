@@ -1,0 +1,37 @@
+<head>
+	<meta charset="utf-8">
+	<title>Logout</title>
+	<meta name="description" content="">
+	<meta name="viewport" content="width=device-width">
+</head>
+
+
+
+
+<body ng-app="logoutApp" ng-controller="logoutController">
+	<div class="background-photo">
+		<div class="jumbotron">
+			<div class="container">
+				<h1>See you soon!</h1>
+			</div>
+
+		</div>
+		<div class="middle-block">
+      <div ng-if="!!loadingShowed">
+        You will be redirect in {{seconds}} seconds.
+      </div >
+      <div ng-if="!loadingShowed">
+       Please, click below.
+      </div>
+			<div class="round-class">
+				<i ng-class="{'fa fa-3x':true, 'fa-spinner fa-pulse fa-fw':!!loadingShowed, 'fa-sign-in':!loadingShowed}" ></i>
+				<span class="sr-only">Loading...</span>
+			</div>
+		</div>class="container">
+				<h1>See you soon!</h1>
+			</div>
+
+		</div>
+		<div class="middle-block">
+      <div ng-if="!!loadingShowed">
+        You will be redirect in {{seconds}} seconds.

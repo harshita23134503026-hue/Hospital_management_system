@@ -1,0 +1,697 @@
+﻿
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+#img1
+{
+  color:black;
+  padding-bottom: 10px;
+  font-size: 35px;
+  padding-right: 400px;
+  padding-top: 300px;
+  padding-left: 50px;
+}
+#img2
+{
+  color:black;
+  padding-bottom: 300px;
+  font-size: 40px;
+  padding-left: 410px;
+  padding-top: 300px;
+}
+#img3
+{
+  color:black;
+  padding-bottom: 250px;
+  font-size: 35px;
+  padding-right: 400px;
+  padding-top: 300px;
+}
+#logo
+{
+  margin-left: 200px;
+  transition:  0.5s all ease;
+  opacity: 80%;
+}
+ #logo:hover
+{
+  transform: scale(1.2);
+}
+.eaight-section{
+    height: 530px;
+    width: 100%;
+    background: #DFF3FA;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    /* align-items: center; */
+    flex-direction: row;
+  
+}
+.client{
+    height: 80px;
+    position: relative;
+    top: 20px;
+    width: 100%;
+    background: #DFF3FA;
+    text-align: center;
+    padding-top: 50px;
+}
+.clients::before{
+    content: '';
+    height: 4px;
+    width: 200px;
+    background: gold;
+    position: absolute;
+    top: 90px;
+    left: 600px;
+}
+.clients::after{
+    content: '';
+    height: 4px;
+    width: 200px;
+    background: #002244;
+    position: absolute;
+    top: 90px;
+    right: 550px;
+}
+.eaight-section h2{
+    color: #000;
+    font-weight: bold;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 18px;
+}
+.eaight-section p{
+    color: gray;
+    font-weight: 700;
+    font-size: 17px;
+    text-align: center;
+    padding-top: 8px;
+}
+.eaight-section .eght-sect-frst{
+    height: 350px;
+    width: 340px;
+    border-radius: 8px;
+    background-color: #fff;
+    border: 2px solid #50B1F9;
+    position: relative;
+    margin-top: 50px;
+}
+.eaight-section .eght-sect-frst img{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    position: absolute;
+    top: 30px;
+    left: 110px;
+    transition: all ease-in-out 0.5s;
+}
+.eaight-section .eght-sect-frst img:hover{
+    transform: scale(1.1);
+}
+.eaight-section .eght-sect-frst p{
+    font-size: 15px;
+    padding-top: 170px;
+}
+.eaight-section .eght-sect-scnd{
+    height: 350px;
+    width: 340px;
+    border-radius: 8px;
+    border: 2px solid #50B1F9;
+    background-color: #fff;
+    position: relative;
+    margin-top: 50px;
+
+}
+.eaight-section .eght-sect-scnd img{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    position: absolute;
+    top: 30px;
+    left: 110px;
+    transition: all ease-in-out 0.5s;
+}
+.eaight-section .eght-sect-scnd img:hover{
+    transform: scale(1.1);
+}
+.eaight-section .eght-sect-scnd p{
+    font-size: 15px;
+    padding-top: 170px;
+}
+.eaight-section .eght-sect-thrd{
+    height: 350px;
+    width: 340px;
+    border-radius: 8px;
+    background-color: #fff;
+    border: 2px solid #50B1F9;
+    position: relative;
+    margin-top: 50px;
+}
+.eaight-section .eght-sect-thrd img{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    position: absolute;
+    top: 30px;
+    left: 110px;
+    transition: all ease-in-out 0.5s;
+}
+.eaight-section .eght-sect-thrd img:hover{
+    transform: scale(1.1);
+}
+.eaight-section .eght-sect-thrd p{
+    font-size: 15px;
+    padding-top: 170px;
+}
+.slider{
+    height: 500px;
+    width: 100%;
+    opacity: 90%;
+    position: relative;
+    top: 0px;
+    background-image: url(Images/hos5.png);
+    background-size: 100% 100%;
+    animation-name: changeimage;
+    animation-duration: 20s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    transition-property: background-image;
+    transition-duration: 2s;
+}
+@keyframes changeimage{
+    0%{
+        background-image: url(Images/hos5.png);
+    }
+    50%{
+        background-image: url(Images/sliderimg.png);
+    }
+}
+
+.slider h1{
+    color: #000;
+    font-weight: 600;
+    font-size: 80px;
+    padding-top: 180px;
+    padding-left: 120px;
+}
+.slider .sp{
+    color: #0d09df;
+}
+.slider .sp2{
+    font-size: 40px;
+    padding-left: 120px;
+    font-weight: bolder;
+    color: #000;
+}
+.slider p{
+    color: #000;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 25px;
+    padding-top: 20px;
+    padding-left: 120px;
+}
+.slider .btn{
+    height: 60px;
+    width: 250px;
+    margin-top: 15px;
+    margin-left: 120px;
+    font-weight: bolder;
+    color: #fff;
+    background-color: #1f14f4;
+    border: none;
+    font-size: 17px;
+    transition: all ease-in-out 0.6s;
+}
+#links
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  top: 8px;
+  right: 160px;
+}
+#link2
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  top: 8px;
+  right: 120px;
+}
+#link3
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  top: 8px;
+  right: 80px;
+}
+#link4
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  top: 8px;
+  right: 40px;
+}
+#link5
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  top: 8px;
+  right: 1px;
+}
+#link
+{
+  height: 30px;
+  width: 30px;
+}
+#flinks
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  left: 180px;
+}
+#flink1
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  left: 180px;
+}
+#flink2
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  left: 130px;
+}
+#flink3
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  left: 80px;
+}
+#flink4
+{
+  height: 30px;
+  width: 30px;
+  position:absolute;
+  left: 30px;
+}
+
+#careers
+{
+  text-decoration: none;
+}
+#vl
+{
+  border-left: 1px solid white;
+  height: 250px;
+  margin-top: 25px;
+}
+#box 
+{
+  opacity: 0.2;
+}
+#box:hover{
+ background-color:blue;
+}
+#deptimg
+{
+  height:230px;
+  width:357px;
+  position: relative;
+}
+#excellance
+{
+  padding-top: 20px;
+  position: relative;
+  font-family: Georgia;
+  text-align: center;
+  color:navy;
+}
+
+    </style>
+</head>
+<body>
+  <div class="container-fluid" style="position: fixed; z-index: 999;">
+    <div class="row">
+      <div class="col-sm-12" style="background: rgba(0, 0, 0, 0.5);">
+        <h2 style="color:rgb(68,218,255); position: relative; height: 40px;">
+          <a href="tel:+919919269438" style="font-weight: bold; text-decoration: none; color: black; font-size: 20px;"> <img src="Images/viber.png" id="link"> +91 9919269438</a>
+          <a href="https://instagram.com/sam_6_21?utm_source=qr&igshid=OGIxMTE0OTdkZA==" > <img src="Images/blackinsta.png" id="links"/></a>
+          <a href="https://wa.me/+919919269438" > <img src="Images/blackwhatsapp.png" id="link2"/></a>
+          <a href="https://wa.me/+919919269438" > <img src="Images/blacktwitter.png" id="link3"/></a>
+          <a href="https://twitter.com/Sanyabarnw93597" > <img src="Images/twitter (1).png" id="link3"/></a>
+          <a href="mailto:sanyabarnwal06@gmail.com?" > <img src="Images/blackemail (1).png" id="link4"/></a>
+          <a href="https://www.linkedin.com/in/sanya-barnwal-99aa3a285" > <img src="Images/blacklinkedin.png" id="link5"/></a>
+          </h2>
+
+      </div>
+    </div>
+  </div>
+  <br/>
+<div class="conatainer">
+    <div class="row" style="padding-top: 50px;">
+        <div class="col-sm-2">
+    <img src="Images/LOGO.png " style="height:100px; width:100px;" id="logo"></div>
+    <div class="col-sm-10">
+    <h2 style="text-align:center; font-size:50px; font-family:Castellar; color:black; text-shadow:1px 2px 4px rgb(0, 0, 0);">MEDWIN CARES</h2>
+    <p style="text-align:center; font-size:20px;">Gomati Nagar,Lucknow Uttar Pradesh</p>
+</div>
+</div>
+</div>
+<div>
+    <ul class="nav text-bg-info" >
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="loginpage.html"><button type="button" class="btn btn-primary btn-sm">Login</button></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">ABOUT US
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="aboutus.html">ABOUT HOSPITAL</a></li>
+              <li><a class="dropdown-item" href="facilities.html">FACILITY</a></li>
+            </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="#findlocation">Direction</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="gallery.html">Gallery</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-light" href="specialist.html">Our specialists</a>
+          
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-light" href="covid help.html">Covid Help</a>
+        </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="contactus.html">Contact us</a>
+          </li>
+         
+      </ul>
+    </div>
+    <section class="slider">
+      <h1>Medwin <span class="sp"> Care </span></h1>
+      <span class="sp2">HOSPITAL</span>
+      <p>Life is Precious, Why Compromise !</p>
+      <a href="appointment.html"><button class="btn">Make an Appointment</button></a>
+    </section>
+    <br/>
+               <div class="container-fluid">
+                <div class="row">
+                  <div class="col-sm-4">
+                    <img src="Images/shivangi2.png" style="height: 250px; width:350px;"/>
+                  </div>
+                  <div class="col-sm-3"> <h3>Welcome to MEDWIN CARES.</h3>
+                  <p style="font-size: large;">Every Community, Every Neighborhood, <br/>Every Life - Healthy And Happy.</p>
+                  <img src="Images/sign.png" style="height: 100px; width: 200px;"/>
+                  </div>
+
+                  <div class="col-sm-5">
+                    <div class="d-grid gap-2 col-6 mx-auto">
+                    <a href="#Ambulance"> <button class="btn btn-primary" type="button" style=" height:50px; width: 350px;"><img src="Images/ambulance.png" style="height: 40px; width:40px;"/> Ambulance Services <img src="Images/arrow-right.png" style="height: 20px; width:20px;"/> </button></a>
+                    <a href="specialist.html"><button class="btn btn-primary" type="button" style=" height:50px; width: 350px;"> <img src="Images/doctoricon.png" style="height: 40px; width:40px;"/>Qualified Doctors <img src="Images/arrow-right.png" style="height: 20px; width:20px;"/></button></a>
+                    <a href="appointment.html"><button class="btn btn-primary" type="button" style=" height:50px; width: 350px;"> <img src="Images/time.png" style="height: 40px; width:40px;"/>Make an Appointment <img src="Images/arrow-right.png" style="height: 20px; width:20px;"/></button></a>
+                    <a href="#findlocation"><button class="btn btn-primary" type="button" style=" height:50px; width: 350px;" ><img src="Images/mapicon.png" style="height: 40px; width:40px;"/> Find location  <img src="Images/arrow-right.png" style="height: 20px; width:20px;" /></button></a>
+                    <a href="#emergencyhelp"> <button class="btn btn-primary" type="button" style=" height:50px; width: 350px;"> <img src="Images/emergency-callicon.png" style="height: 30px; width:30px;"/>Emergency Help <img src="Images/arrow-right.png" style="height: 20px; width: 20px;"/></button></a>
+                    </div>
+                  </div>
+                </div>
+               </div>
+               <br/><br/>
+
+               <div class="row">
+                <div class="col-sm-1"></div>
+                <div class="col-sm-5 mb-3 mb-sm-0">
+                  <div class="card" style="align-items: center; background-color:#88c8f9; margin-left: 10px;">
+                    <div class="card-body">
+                      <img src="Images/red-cross.png" style=" height: 30px; width:30px;"/>
+                      <h5 class="card-title">Health Checkups</h5>
+                      <hr/>
+                      <p class="card-text">Find all Health checkup packages.</p>
+                      <a href="view more.html" class="btn btn-primary">VIEW NOW</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-5">
+                  <div class="card" style="align-items: center; background-color:#88c8f9; margin-left: 10px;">
+                    <div class="card-body">
+                      <img src="Images/stethoscope.png" style=" height: 30px; width:30px;">
+                      <h5 class="card-title">OUR DOCTORS</h5>
+                      <hr/>
+                      <p class="card-text">Choose by name, speciality and more.</p>
+                      <a href="specialist.html" class="btn btn-primary">VIEW NOW</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-1"></div>
+              </div>
+              <br/>
+
+              <div class="row">
+                <div class="col-sm-3"></div>
+                <div class="col-sm-5">
+                  <div class="card" style="align-items: center;  background-color:#88c8f9; margin-left: 50px; ">
+                    <div class="card-body">
+                      <img src="Images/telegram.png" style=" height: 30px; width:30px;">
+                      <h5 class="card-title">SEND YOUR DETAILS</h5>
+                      <hr/>
+                      <p class="card-text">Click in, walk in, or call us today.</p>
+                      <a href="appointment.html" class="btn btn-primary">SEND NOW</a>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <br/><br/>
+
+               
+                
+                <div>
+                <div class="col-sm-3"></div>
+              </div>
+               <div class="client">
+                <h2 class="clients">OUR PATIENT's REVIEW</h2>
+            </div>
+            <div>
+            <section class="eaight-section">
+                <div class="eght-sect-frst">
+                    <img src="Images/harshita,png.jpg">
+                    <p><q>I am so glad I chose Medwin Care and would highly recommended to anyone </q></p>
+                    <h2>Er. Harshita Singh <br><br>
+                        ⭐⭐⭐⭐⭐
+                    </h2>
+        
+                </div>
+                <div class="eght-sect-scnd">
+                    <img src="Images/sanya.png.jpg">
+                    <p><q>Doctors and Staffs are very helpful, Had a great experience and recovery was also fast</q></p>
+                    <h2>Er. Sanya Barnwal <br><br>
+                        ⭐⭐⭐⭐⭐
+                    </h2>
+                </div>
+                <div class="eght-sect-thrd">
+                    <img src="Images/renu.png.jpg">
+                    <p><q>It was a cmfrtable sty, I've never had to wait more than few minutes when I arrive on time</q></p>
+                    <h2>Er. Renu Bharti <br><br>
+                        ⭐⭐⭐⭐⭐
+                    </h2>
+                </div>
+                </section>
+               
+                </div>
+                <br/><br/>
+
+
+              <div class="container-fluid" ><img src="Images/cardbg.png" style="position: absolute; width: 100%; height: 1050px;"/>
+                <h2 id="excellance"><b>-Our Center of Excellance-</b></h2>
+                <br/><br/>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                  <div class="col">
+                    <div class="card">
+                      <img src="Images/cardiology.png" id="deptimg" class="card-img-top" alt="...">
+                      <div class="card-body">
+                        <h5 class="card-title">CARDIOLOGY</h5>
+                        <p>A World Class Offering That Embraces All the New Age Practices And Processes To Deliver To You the Best Possible Care And Cure. The Cardiology Department of Sahara Hospital has a pool of highly skilled Doctors.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card">
+                      <img src="Images/nephrology.png" id="deptimg" class="card-img-top" alt="...">
+                      <div class="card-body">
+                        <h5 class="card-title">NEPHROLOGY</h5>
+                        <p class="card-text">Department of Nephrology specializes in all aspects of kidney diseases and related problems. Our mission is to provide great clinical care with utmost patient safety and convenience, at an affordable price.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card">
+                      <img src="Images/neurosurgery.png"id="deptimg" class="card-img-top" alt="...">
+                      <div class="card-body">
+                        <h5 class="card-title">NEUROSURGERY</h5>
+                        <p class="card-text">The department consists of reputed team in both Neurosurgery and Neuro medicine The Neurosurgery department is headed by Dr. Mazhar Husain (M. Ch). He is Chief Neurosurgeon of Sahara Hospital.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card">
+                      <img src="Images/anesthesiology.png" id="deptimg" class="card-img-top" alt="...">
+                      <div class="card-body">
+                        <h5 class="card-title">ANESTHESIOLOGY</h5>
+                        <p class="card-text">The department of Anesthesiology is committed to provide the highest quality of anesthesia services. We tre patients of all age groups from Pediatr to Coriatric from nowborns to old ones.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card">
+                      <img src="Images/pulmonology.png" id="deptimg" class="card-img-top" alt="...">
+                      <div class="card-body">
+                        <h5 class="card-title">PULMONOLOGY</h5>
+                        <p class="card-text">DEPT OF PULMONARY MEDICINE offers high quality health care and tertiary care facilities
+
+                          for chest diseases like Asthma, Chronic Obstructive Pulmonary Disease, TB esp. Multi-Drug
+                          
+                          Resistant.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card" >
+                      <img src="Images/dermatology.png"id="deptimg" class="card-img-top" alt="...">
+                      <div class="card-body">
+                        <h5 class="card-title">DERMATOLOGY</h5>
+                        <p class="card-text">We at Sahara Hospital deliver Skin and Hair care through the specialty of Dermatology.The Cosmetic Dermatology Program offers far more than the usual options.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <br/><br/><br/><br/><br/>
+                <div class="col-3 mx-auto">
+                  <a href="view more.html"><button type="button" class="btn btn-outline-primary btn-lg"  style="height:80px; width:250px; text-decoration: none; ">View More</button></a>
+                </div>
+                <br/><br/>
+
+                <div class="container-fluid"  style="height: 300px; width: 100%; background-color: rgb(38, 179, 250);">
+                  <div class="row" id="Ambulance">
+                    <div class="col-sm-4" style=" font-weight: bold; font-size: 30px; margin-top: 100px; padding-left: 50px;"><img src="Images/telephone-call.png" style="height:30px; width:30px;" /> Emergency and Ambulance<br/>0674-4567-546</div>
+                    <div class="col-sm-4" id="vl" style=" font-weight: bold; font-size: 30px; "> <img src="Images/email (2).png" style="height:30px; width:30px; margin-top: 100px;"/> <p style="font-size: 25px; margin-top: -35px; padding-left: 50px;">Send us Message<br/> @medwincares.gmail.com</p></div>
+                    <div class="col-sm-4" id="vl" style=" font-weight: bold; font-size: 30px; "> <img src="Images/road.png" style="height:30px; width:30px; margin-top: 100px;"/><p style="font-size: 20px; margin-top: -35px; padding-left: 50px;"> <b>Visit Our Location</b><br/> MEDWIN CARES Gomati Nagar,Lucknow Uttar Pradesh </p></div>
+                  </div>
+                </div>
+
+              <br/><br/>
+              
+              <div class="container-fluid">  
+               <div class="row" id="findlocation">
+                <div class="col-sm-6">
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.8884940694657!2d80.94280467604759!3d26.87528357089901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd64f2bcc1a5%3A0x45c18f03f9d6f7a3!2sVivekanand%20Hospital%20Lucknow!5e0!3m2!1sen!2sin!4v1694575841512!5m2!1sen!2sin" width="550" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" ></iframe>
+               <br/><br/>
+                </div>
+                <div class="col-sm-5" id="emergencyhelp">
+                  <h4>Emergency Help <img src="Images/newemergency.png" style="height: 30px; width:30px;" /></h4>
+                  <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="enter your name">
+                  </div>
+                  <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Email</label>
+                    <input type="Email" class="form-control" id="exampleFormControlInput1" placeholder="enter your email">
+                  </div>
+                  <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">contact number</label>
+                    <input type="number" class="form-control" id="exampleFormControlInput1" placeholder="enter your number">
+                  </div>
+                  <div class="mb-3">
+                    <label for="exampleFormControlTextarea1" class="form-label">Message</label>
+                    <textarea class="form-control" id="exampleFormControlTextarea2" rows="3"></textarea>
+                    <button class="btn btn-primary">Send</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+               <style>
+               a:hover{
+                   color: blue;
+               }
+               ion-icon:hover{
+                   background-color:aquamarine;
+               }
+               </style>
+              
+                   <div class="container-fluid bg-dark">
+                       <div class="row">
+                        <div class="col-sm-3">
+                          <img src="Images/letter-m.png" style="height: 40px; width: 40px; margin-top: 80px;"/><br/>
+                         <h2 style="font-family: Cambria;font-size: 20px; color:white; "> MEDWIN CARES<br/>Gomati Nagar,Lucknow<br/> Uttar Pradesh</h2>
+                         <br/><br/><br/>
+                         
+                         <h3 style="color: white;">Follow us on:</h3>
+                         <br/>
+                         <a href="mailto:harshita.6449.12a@email.com?" > <img src="Images/gmail.png" id="flinks"/></a>
+                         <a href="https://t.me/Harshita_30agst03" > <img src="Images/telegram2.png" id="flink2"/></a>
+                         <a href="https://www.linkedin.com/in/harshita-singh-3991b6286" > <img src="Images/linkedin.png" id="flink2"/></a>
+                         <a href="https://wa.me/+917376638535" > <img src="Images/whatsapp.png" id="flink3"/></a>
+                         <a href="https://instagram.com/harshita_30_03?utm_source=qr&igshid=MzNlNGNkZWQ4Mg==" > <img src="Images/instagram.png" id="flink4"/></a>
+
+                        </div>
+                           <div class="col-sm-3">
+                             <h2 class="text-light">Company</h2><br/><br/>
+                               <li><a href="#excellance" class="text-light" id="careers">Careers</a></li>
+                               <li><a href="contactus.html" class="text-light" id="careers"> Contact Us</a></li>
+                               <li><a href="loginpage.html" class="text-light" id="careers"> patient's login</a></li>
+                               <li><a href="gallery.html" class="text-light" id="careers"> Gallery</a></li>
+                           </div>
+                           <div class="col-sm-3">
+                             <h2 class="text-light">Quick links</h2><br/><br/>
+                               <li><a href="specialist.html" class="text-light" id="careers"> Specialists</a></li>
+                               <li><a href="#Ambulance" class="text-light" id="careers"> Ambulance Services</a></li>
+                               <li><a href="#" class="text-light" id="careers"> Medwin Foundation</a></li>
+                               <li><a href="covid help.html" class="text-light" id="careers"> Covid Help+ </a></li>
+                           </div>
+                           <div class="col-sm-3">
+                             <h2 class="text-light">Contact us</h2><br/><br/>
+                               <li><a href="contactus.html" class="text-light" id="careers"><img src="Images/mail.png" style="height: 20px; width: 20px;" > Medwin Cares <br/>
+                               Gomati Nagar,Lucknow<br/>Uttar Pradesh</a></li>
+                               <br/>
+                               <li><a href="tel:+917376638535" class="text-light" id="careers"> <b>Phone:</b>+91 7376638535</a></li>
+                               <li><a href="tel:+919919269438" class="text-light" id="careers"> <b>Phone:</b>+91 9919269438</a></li>
+                               <li><a href="tel:+917459058913" class="text-light" id="careers"> <b>Land-line:</b>+91 7459058913</a></li>
+                               <li><a href="mailto:harshita.6449.12a@email.com?" class="text-light" id="careers"> <b>Email:</b>harshita.6449.12a@gmail.com</a></li>
+                               <li><a href="mailto:sanyabarnwal06@gmail.com?" class="text-light" id="careers"> <b>Email:</b> sanyabarnwal@gmail.com</a></li>
+                               <li><a href="mailto:medwincares@gmail@gmail.com?" class="text-light" id="careers"><b>Email:</b> medwincares@gmail.com</a></li>
+                               <li><a href="#" class="text-light" id="careers"> </a></li>
+                           </div>
+                       </div>
+                       <hr style="color: white;"/>
+                       <img src="Images/copyright.png" style="height: 50px; width: 50px; margin-left: 550px;"/><br/><br/>
+                       <p style="font-size: 20px;  color:white; margin-left: 400px;">Copyright 2023-Medwin Cares Hospital</p>
+                       <div class="row">
+                        <div class="col-sm-2"><a href="termsconditions.html" style="text-decoration: none; color: white;"><p style="color: white;">Terms & Conditions </a></p> 
+                          </div>
+                          <div class="col-sm-10"><a href="privacypolicy.html" style="text-decoration: none;"><p style=" color: white; margin-left: 800px; ">Privacy Policy</p></a></div>
+                       </div>
+                   </div>
+</body>
+</html>

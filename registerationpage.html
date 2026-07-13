@@ -1,0 +1,99 @@
+<html>
+<head><title> Registration form</title>
+  <style>
+     #img
+     {
+      position: absolute;
+      height:1100px;
+     }
+     #form
+     {
+   
+      position: relative;
+      background-color: rgba(255,255,255,0.25);
+      height:1050px;
+      width:900px;
+     }
+     #box
+     {
+      height:30px;
+      width:200px;
+
+      background-color: lightgray;
+     }
+  </style>
+</head>
+<body>
+  <div class="container">
+     <div>
+    <img src="Images/regbg.png" id="img"/>
+    <div id="form">
+       <h1 style="color:blue;"><b><u>MEDWIN CARES</u></b></h1>
+      <h2><u> New Patient Registeration Form</u></h2>
+      [Plese fill in the Form below]
+      <hr/>
+	  
+	  Patient Name:-
+	  <input type="text" placeholder="enter first name"id="box"/>
+    
+	  <input type="text" placeholder="enter last name"id="box"/>
+
+	  <br/></br>
+	  
+	  
+	  Patients's DOB:-
+	  <input type="date"id="box"/>
+	  <br><br>
+	  Select your Gender
+    <br/>
+	  <input type="radio"name="Gender"value="Male"/>Male<br/>
+	  <input type="radio"name="Gender"value="Female"/>Female<br/>
+      <input type="radio"name="Gender"value="others"/>others<br/>	  
+	  <br/>
+      enter email:
+      <input type="email" placeholder="Enter Email Address"id="box"/>
+      enter mobile no.:
+      <input type="number" placeholder="Enter Mobile no."id="box"/>
+      <br/><br/>
+      create password:
+      <input type="password" placeholder="Enter password"id="box"/>
+      <br/><br/>
+	     Symptoms:
+       <input type="text"id="box"/>
+       <br/><br/>
+       height [inches]:
+       <input type="number"id="box"/><br/><br/>
+       weight [kgs]:
+       <input type="number"id="box"/>
+       <br/><br/>
+       marital status:
+       <br/>
+       <input type="radio"name="marital status"value="unmarried"/>unmarried<br/>
+       <input type="radio"name="marital status"value="married"/>married<br/>
+       <input type="radio"name="marital status"value="single"/>single<br/>
+       <input type="radio"name="marital status"value="widowed"/>widowed<br/>
+       <input type="radio"name="marital status"value="divorced"/>divorced<br/>
+       <input type="radio"name="marital status"value="seperated"/>seperated<br/>
+
+       <br/>
+
+	  Enetr your addres:-
+	  <input type="text" placeholder="Street address"id="box">
+    <br/><br/>
+    <input type="text" placeholder="city"id="box">
+    <input type="text" placeholder="state"id="box"><br/><br/>
+
+    <input type="number" placeholder="Postel/zip code"id="box"/>
+    <input type="text" placeholder="country"id="box">
+	  <br/><br/>
+   Past Medical History:<br/>
+   <input type="radio" /> Anemia<br/>
+   <input type="radio" /> Asthma<br/>
+   <input type="radio" /> Bronchitis<br/>
+   <input type="radio" /> Chickenpox
+	  
+	  <center><button style="background-color: blue; color:white;height:30px; width:90px;"><a href="loginpage.html" style="color: white; text-decoration: none;">Submit</a></button></center>
+  </div>
+  </div> 
+</body>
+</html>

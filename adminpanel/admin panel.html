@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Admin Panel</title>
+	
+	<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="style.css">
+  <script src="https://kit.fontawesome.com/032d11eac3.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+
+<div id="page_wrapper">
+  <div id="sidenav" class="sidenav">
+    <div class="sidenav_header">
+      <div class="logo_section">
+        
+        <h3>Medwin-Care</h3>
+      </div>
+      
+      <a href="#" class="sidenav_link active">
+        <i class='bx bx-folder'></i>
+        <h3>Appointments</h3>
+      </a>
+      
+      <a href="#" class="sidenav_link">
+        <i class='bx bx-briefcase'></i>
+        <h3>Treatments</h3>
+      </a>
+      
+      <a href="#" class="sidenav_link">
+        <i class='bx bx-file'></i>
+        <h3>Records</h3>
+      </a>
+      
+      <a href="#" class="sidenav_link">
+        <i class='bx bx-calendar'></i>
+        <h3>Calendar</h3>
+        </a>
+
+        <a href="#" class="sidenav_link">
+          <i class="fa-solid fa-right-from-bracket"></i> 
+          <h3 style="padding-left: 15px;">Logout</h3>
+      </a>
+
+    </div>
+    <div class="sidenav_footer">
+      <a href="#" class="sidenav_link">
+        <i class='bx bx-rocket'></i>
+        <h3>Recovered Cases</h3>
+      </a>
+    </div>
+    
+      <button id="nav_collapse_btn">
+        <i class='bx bxs-chevrons-left'></i>
+      </button>
+    </div>
+  
+    
+  <main>
+    <header>
+      <div class="text">
+        <h2>DASHBOARD</h2> 
+        <p>Overview of the Appointments, Treatments, and Recoveries of Patients.</p>
+
+        <table>
+  
+  <thead>
+    <tr>
+      <th scope="col" width="50px">ID</th>
+      <th scope="col" width="150px">Name</th>
+      <th scope="col" width="100px">Address</th>
+      <th scope="col">Date</th>
+      <th scope="col">Treatments</th>
+      <th scope="col">Status</th>
+      <th scope="col" width="70px">Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td data-label="Account">#3412</td>
+      <td data-label="Due Date">Vimal Kishore</td>
+      <td data-label="Amount">Varnasi</td>
+      <td data-label="Period">03/01/2023</td>
+      <td data-label="Due Date">Bronchitis</td>
+      <td data-label="Amount" style="position: relative;"><span class="pe"></span>Admitted</td>
+      <td data-label="Period"><i class="fa fa-gear ticon"></i>
+      &nbsp; 
+      	<i class="fa fa-angle-down ticon"></i></td>
+    </tr>
+
+    <tr class="active-tr">
+      <td data-label="Account">#3412</td>
+      <td data-label="Due Date">Dipesh Verma</td>
+      <td data-label="Amount">Lucknow</td>
+      <td data-label="Period">29/04/2023</td>
+      <td data-label="Due Date">Rickets</td>
+      <td data-label="Amount" style="position: relative;"><span class="de"></span>Discharged</td>
+      <td data-label="Period"><i class="fa fa-gear  ticon"></i>
+      &nbsp; 
+      	<i class="fa fa-angle-down ticon"></i></td>
+    </tr>
+   <tr>
+      <td data-label="Account">#3412</td>
+      <td data-label="Due Date">Devansh Gupta</td>
+      <td data-label="Amount">Ujjain</td>
+      <td data-label="Period">08/05/2023</td>
+      <td data-label="Due Date">Cancer</td>
+      <td data-label="Amount" style="position: relative;"><span class="pe"></span>Admitted</td>
+      <td data-label="Period"><i class="fa fa-gear ticon"></i>
+      &nbsp; 
+      	<i class="fa fa-angle-down ticon"></i></td>
+    </tr>
+
+    <tr>
+      <td data-label="Account">#3412</td>
+      <td data-label="Due Date">Vrinda Maddhesiya</td>
+      <td data-label="Amount">Rourkela</td>
+      <td data-label="Period">30/05/2023</td>
+      <td data-label="Due Date">Beri-Beri</td>
+      <td data-label="Amount" style="position: relative;"><span class="pe"></span>Admitted</td>
+      <td data-label="Period"><i class="fa fa-gear ticon"></i>
+      &nbsp; 
+      	<i class="fa fa-angle-down ticon"></i></td>
+    </tr>
+    <tr>
+      <td data-label="Account">#3412</td>
+      <td data-label="Due Date">Sanjana Shree</td>
+      <td data-label="Amount">Meerut</td>
+      <td data-label="Period">14/06/2023</td>
+      <td data-label="Due Date">Exima</td>
+      <td data-label="Amount" style="position: relative;"><span class="de"></span>Discharged</td>
+      <td data-label="Period"><i class="fa fa-gear ticon"></i>
+      &nbsp; 
+      	<i class="fa fa-angle-down ticon"></i></td>
+    </tr>
+
+    <tr>
+      <td data-label="Account">#3412</td>
+      <td data-label="Due Date">Prerna Kesharwani</td>
+      <td data-label="Amount">Noida</td>
+      <td data-label="Period">27/06/2023</td>
+      <td data-label="Due Date">Arthritis</td>
+      <td data-label="Amount" style="position: relative;"><span class="pe"></span>Admitted</td>
+      <td data-label="Period"><i class="fa fa-gear ticon"></i>
+      &nbsp; 
+      	<i class="fa fa-angle-down ticon"></i></td>
+    </tr>
+  </tbody>
+</table>
+      </div>
+      <div>
+        <button id="theme_switch">
+          <i class='bx bx-sun'></i>
+        </button>
+      </div>
+    </header>
+    
+    
+  </main>
+  
+  
+</div>
+
+<script type="text/javascript" src="admin.js">
+</script>
+
+</body>
+</html>

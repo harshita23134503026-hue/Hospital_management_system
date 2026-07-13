@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .slider{
+    height: 500px;
+    width: 100%;
+    opacity: 90%;
+    position: relative;
+    top: 0px;
+    background-image: url(Images/hos\ 1.png);
+    background-size: 100% 100%;
+    animation-name: changeimage;
+    animation-duration: 15s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    transition-property: background-image;
+    transition-duration: 0.5s;
+}
+@keyframes changeimage{
+    0%{
+        background-image: url(Images/hos\ 3.png);
+    }
+    50%{
+        background-image: url(Images/hos5.png);
+    }
+}
+    </style>
+</head>
+<body>
+    <section class="slider">
+        <h1>Medwin <span class="sp"> Care !</span></h1>
+        <span class="sp2">HOSPITAL</span>
+        <p>Life is Precious, Why Compromise</p>
+        <button class="btn">Make an Appointment</button>
+    </section>
+    <div id="carouselExampleCaptions" class="carousel slide" id="slider">
+        <div class="carousel-indicators">
+  
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+  
+        <div class="container-fluid">
+          <div class="carousel" data-bs-ride="carousel"data-bs-interval="3000" data-bs-pause="true">
+              <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="Images/hos 3.png" class="d-block w-100" alt="..."style="height:500px; width:350px;;">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h5 id="img3">You are in the Right Place<br/> at the Right Time</h5>
+                    </div>
+                  </div>          
+                  <div class="carousel-item active" >
+                    <img src="Images/hos 2.png" class="d-block w-100" alt="..."style="height:500px; width:350px;">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h5 id="img2">Medical Services that <br/>You can Trust 100% </h5>
+                    </div>
+                  </div>
+                  <div class="carousel-item active">
+                    <img src="Images/hos5.png" class="d-block w-100" alt="..." style="height:500px; width:350px;">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h5 id="img1">We Take Care of Your<br/>Healthy Health </h5>
+                      <p style="color: black; padding-bottom: 170px; padding-right: 280px;">From preventive cares and checkups, to immunization and examines,<br/>our primary care physician and providers work to keep your whole family <br/>healthy  & strong each and every day.</p>
+                      <a href="appointment.html"><button id="button" type="button" class="btn btn-primary btn-lg">Make an Appointment</button></a>
+                    </div>
+                  </div>
+              </div>
+          </div>
+       </div>
+</body>
+</html>
